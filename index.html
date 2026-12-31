@@ -55,7 +55,7 @@ const sets=[
 ];
 const moods=[['☀️','Radiant'],['🌷','Happy'],['☁️','Calm'],['🌧️','Low'],['🌙','Reflective']];
 const prompts=['What is something small that made today feel special?','What would your younger self be proud of today?','Describe a place where you feel completely at peace.','What are you learning to let go of?','Write a letter to the person you hope to become.','What did today teach you about yourself?','Describe a memory you wish you could frame.','What does your ideal ordinary day look like?','What are five things you want to remember about this season?','When did you last feel truly understood?','What are you looking forward to, even if it is tiny?','What is one thing you wish you said out loud?'];
-const defaults=()=>({cover:'brown',name:'Your Name',intro:'A little collection of the things I never want to forget.',quote:'“Collect moments, not things.”',start:new Date().toISOString().slice(0,10),avatar:'',avatarPos:50,last:null,spreads:[]});
+const defaults=()=>({cover:'brown',name:'Yepp',intro:'A little collection of the things I never want to forget.',quote:'“Collect moments, not things.”',start:new Date().toISOString().slice(0,10),avatar:'',avatarPos:50,last:null,spreads:[]});
 let d=defaults(),idx=-1,focus='right',cat=0,chosenMood='';
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function toast(s){$('toast').textContent=s;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1900)}
